@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Database
+backend_v2/carecircle.db
+*.db
+
+# Backend Uploads
+backend_v2/uploads/
+
+# Flutter generated files / IDEs (general)
+.idea/
+*.iml
+.vscode/
+
+# Local diagnostic/log files in frontend
+frontend/build_error.txt
+frontend/build_log.txt
+frontend/build_log_utf8.txt
+frontend/build_output.txt
+frontend/flutter_analyze_output*.txt
+frontend/analysis_report*.txt
+frontend/analysis_report_utf8.txt
+backend_v2/schema_results.txt

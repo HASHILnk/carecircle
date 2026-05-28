@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "610907261055",
+    "project_id": "carecircle-a61f7",
+    "storage_bucket": "carecircle-a61f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610907261055:android:617ad12f899a3c97e6174a",
+        "android_client_info": {
+          "package_name": "com.carecircle.carecircle_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-32M55wPqh0mGKs_F3xTNONxRiUtuvwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
